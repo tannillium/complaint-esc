@@ -1,0 +1,33 @@
+{
+  "skills": {
+    "create-verification-skill": {
+      "commit": "01a302959b3b1645687ed8692d24945daf7b031a",
+      "computedHash": "17eb520e64cb0e0547f01f35e116e9bd560789c1a981657a315b87b079f40b47",
+      "skillPath": "skills/create-verification-skill/SKILL.md",
+      "source": "PickleBoxer/pstack",
+      "sourceType": "github"
+    },
+    "grill-me": {
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "computedHash": "ab1acb9fbd9eaee03da254abb8a8de228d1e7a07475fe959da4a5eefa34ea4b9",
+      "skillPath": "skills/productivity/grill-me/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "impeccable": {
+      "commit": "f28c8037d990fc9231c2bf7d80bd5e2bdad246dd",
+      "computedHash": "aa961604eb0ff06cbb77a93957b8cdf3d250a9effcd76ef034f8504ef668a340",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "source": "pbakaus/impeccable",
+      "sourceType": "github"
+    },
+    "improve-codebase-architecture": {
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "computedHash": "5d69191136d3a0d622ff3a4a07dfa96ec286326380946b8a5e335d5cb6f6b8bc",
+      "skillPath": "skills/engineering/improve-codebase-architecture/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

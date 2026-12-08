@@ -1,0 +1,30 @@
+# Which pretrained models to load. Change a name here to swap or fine-tune
+# a model later; the code never hard-codes these names. Every prediction is
+# stored with the `version` string so old and new scores can be told apart.
+
+sentiment:
+  name: cardiffnlp/twitter-roberta-base-sentiment-latest
+  version: cardiff-roberta-latest-v1
+  labels: [negative, neutral, positive]
+
+toxicity:
+  name: unitary/toxic-bert
+  version: toxic-bert-v1
+
+escalation:
+  # Trained by us in step 4 and saved to this path.
+  path: backend/models/escalation_xgb.json
+  version: xgb-synthetic-v1
+  # Computed but not given to the model. Product has no effect in the simulator,
+  # so the model only learned noise from it (test PR AUC 0.639 with, 0.650 without).
+  # Try putting it back when retraining on real data.
+  exclude_features: [product]
+  label:
+    # A message is labelled "will escalate" if an escalation event happens in
+    # the next N customer messages after it.
+    lookahead_messages: 3
+    # Abuse only counts as escalation when hidden frustration is above this.
+    abuse_frustration_threshold: 0.8
+
+alerts:
+  default_threshold: 70   # 0-100; adjustable from the dashboard at runtime

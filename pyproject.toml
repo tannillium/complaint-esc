@@ -1,0 +1,30 @@
+[project]
+name = "complaintesc"
+version = "0.1.0"
+description = "Customer sentiment and escalation prediction for an existing support chatbot"
+requires-python = ">=3.12,<3.13"
+# Only what steps 1-2 need. The heavy ML packages (torch, transformers,
+# xgboost, shap) are added in steps 3-4, so setup stays fast for now.
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "pydantic-settings>=2.4",
+    "pyyaml>=6.0",
+    "pandas>=2.2",
+    "numpy>=2.0",
+    "torch>=2.15.0",
+    "transformers>=5.27.0",
+    "pyarrow>=26.0.1",
+    "xgboost>=3.4.1",
+    "scikit-learn>=1.9.1",
+    "psycopg[binary,pool]>=3.2",
+]
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+]

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
+dist/
+# Kaggle CSV and generated data stay local
+data/
+# Trained model files
+backend/models/
+.DS_Store
+
+# Local assistant tooling state
+.claude/
+.impeccable/

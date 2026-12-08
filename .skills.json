@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "pstack-claude-unslop": {
+      "version": "1.0.2",
+      "installedAt": "2026-12-08T13:14:41.238Z",
+      "platform": "gemini"
+    }
+  }
+}
