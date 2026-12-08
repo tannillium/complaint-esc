@@ -1,0 +1,226 @@
+{
+  "rows": 10486,
+  "tickets": 1670,
+  "positive_rate": 0.0942,
+  "roc_auc": 0.936,
+  "pr_auc": 0.6499,
+  "thresholds": {
+    "50": {
+      "message_precision": 0.643,
+      "message_recall": 0.448,
+      "escalations_caught": 0.828,
+      "escalations_warned_early": 0.471,
+      "median_messages_of_warning": 2.0,
+      "calm_tickets_falsely_alerted": 0.059
+    },
+    "60": {
+      "message_precision": 0.755,
+      "message_recall": 0.333,
+      "escalations_caught": 0.759,
+      "escalations_warned_early": 0.31,
+      "median_messages_of_warning": 2.0,
+      "calm_tickets_falsely_alerted": 0.035
+    },
+    "70": {
+      "message_precision": 0.857,
+      "message_recall": 0.23,
+      "escalations_caught": 0.674,
+      "escalations_warned_early": 0.153,
+      "median_messages_of_warning": 1.0,
+      "calm_tickets_falsely_alerted": 0.016
+    },
+    "80": {
+      "message_precision": 0.948,
+      "message_recall": 0.148,
+      "escalations_caught": 0.529,
+      "escalations_warned_early": 0.034,
+      "median_messages_of_warning": 1.0,
+      "calm_tickets_falsely_alerted": 0.004
+    }
+  },
+  "calibration": [
+    {
+      "bin": "(-0.001, 10.0]",
+      "predicted": 1.2,
+      "actual": 1.1,
+      "n": 8033
+    },
+    {
+      "bin": "(10.0, 30.0]",
+      "predicted": 19.5,
+      "actual": 18.7,
+      "n": 1027
+    },
+    {
+      "bin": "(30.0, 50.0]",
+      "predicted": 39.4,
+      "actual": 36.2,
+      "n": 737
+    },
+    {
+      "bin": "(50.0, 70.0]",
+      "predicted": 58.6,
+      "actual": 50.9,
+      "n": 424
+    },
+    {
+      "bin": "(70.0, 90.0]",
+      "predicted": 77.4,
+      "actual": 75.6,
+      "n": 156
+    },
+    {
+      "bin": "(90.0, 100.0]",
+      "predicted": 97.5,
+      "actual": 100.0,
+      "n": 109
+    }
+  ],
+  "importance": [
+    {
+      "feature": "toxicity_max",
+      "label": "Highest toxicity so far",
+      "mean_abs_shap": 0.6368
+    },
+    {
+      "feature": "toxicity_now",
+      "label": "Toxicity of latest message",
+      "mean_abs_shap": 0.4544
+    },
+    {
+      "feature": "caps_max",
+      "label": "Most CAPITALS so far",
+      "mean_abs_shap": 0.4171
+    },
+    {
+      "feature": "typing_cps_mean",
+      "label": "Typing speed (average)",
+      "mean_abs_shap": 0.3525
+    },
+    {
+      "feature": "sentiment_now",
+      "label": "Sentiment of latest message",
+      "mean_abs_shap": 0.3134
+    },
+    {
+      "feature": "sentiment_mean",
+      "label": "Average sentiment",
+      "mean_abs_shap": 0.2502
+    },
+    {
+      "feature": "sentiment_min",
+      "label": "Lowest sentiment so far",
+      "mean_abs_shap": 0.228
+    },
+    {
+      "feature": "issue_type",
+      "label": "Issue type",
+      "mean_abs_shap": 0.2185
+    },
+    {
+      "feature": "caps_now",
+      "label": "CAPITALS in latest message",
+      "mean_abs_shap": 0.1926
+    },
+    {
+      "feature": "sentiment_change",
+      "label": "Sentiment drop since last message",
+      "mean_abs_shap": 0.1519
+    },
+    {
+      "feature": "typing_cps_now",
+      "label": "Typing speed (latest)",
+      "mean_abs_shap": 0.1512
+    },
+    {
+      "feature": "priority_level",
+      "label": "Ticket priority",
+      "mean_abs_shap": 0.1197
+    },
+    {
+      "feature": "threat_hits",
+      "label": "Threats (reviews, legal, cancelling)",
+      "mean_abs_shap": 0.1169
+    },
+    {
+      "feature": "page_opens_now",
+      "label": "Pages / chat opened",
+      "mean_abs_shap": 0.0838
+    },
+    {
+      "feature": "manager_hits",
+      "label": "Asked for a manager",
+      "mean_abs_shap": 0.0818
+    },
+    {
+      "feature": "msg_no",
+      "label": "Number of messages so far",
+      "mean_abs_shap": 0.0755
+    },
+    {
+      "feature": "insult_hits",
+      "label": "Insults",
+      "mean_abs_shap": 0.0535
+    },
+    {
+      "feature": "last_agent_delay_s",
+      "label": "Wait for last agent reply (s)",
+      "mean_abs_shap": 0.051
+    },
+    {
+      "feature": "mean_agent_delay_s",
+      "label": "Average agent reply time (s)",
+      "mean_abs_shap": 0.0369
+    },
+    {
+      "feature": "minutes_since_start",
+      "label": "Conversation length (minutes)",
+      "mean_abs_shap": 0.0269
+    },
+    {
+      "feature": "sentiment_slope",
+      "label": "Sentiment trend (recent messages)",
+      "mean_abs_shap": 0.0263
+    },
+    {
+      "feature": "return_rate",
+      "label": "Return rate",
+      "mean_abs_shap": 0.0257
+    },
+    {
+      "feature": "max_agent_delay_s",
+      "label": "Longest agent reply time (s)",
+      "mean_abs_shap": 0.0227
+    },
+    {
+      "feature": "purchases",
+      "label": "Past purchases",
+      "mean_abs_shap": 0.0221
+    },
+    {
+      "feature": "negative_share",
+      "label": "Share of negative messages",
+      "mean_abs_shap": 0.0183
+    },
+    {
+      "feature": "returns",
+      "label": "Past returns",
+      "mean_abs_shap": 0.0064
+    },
+    {
+      "feature": "page_opens_change",
+      "label": "Pages opened since last message",
+      "mean_abs_shap": 0.0025
+    },
+    {
+      "feature": "agent_changes",
+      "label": "Times passed to another agent",
+      "mean_abs_shap": 0.0024
+    },
+    {
+      "feature": "profanity_hits",
+      "label": "Profanity",
+      "mean_abs_shap": 0.0003
+    }
+  ]
+}
